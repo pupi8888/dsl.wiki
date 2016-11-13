@@ -1,0 +1,1 @@
+The random user generator script allows you to get userst with random data from a public API
