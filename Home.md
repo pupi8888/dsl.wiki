@@ -2,6 +2,6 @@ Welcome to the dsl wiki!
 
 Here you will find two ruby scripts:
 
-Random user generator
+[Random User Generator](https://github.com/pupi8888/dsl/wiki/Random-User-Generator)
 
-Bulk IP Info
+[Bulk IP Info](https://github.com/pupi8888/dsl/wiki/Bulk-IP-Info)
