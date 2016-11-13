@@ -1,0 +1,1 @@
+This script allows you to get information from a list of IP addresses.
